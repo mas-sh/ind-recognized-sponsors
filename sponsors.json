@@ -34231,18 +34231,21 @@
   {
     "name": "ING Bank N.V.",
     "keys": [
+      "ING",
       "ING Bank"
     ]
   },
   {
     "name": "ING Bank Personeel B.V.",
     "keys": [
+      "ING",
       "ING Bank Personeel"
     ]
   },
   {
     "name": "ING Groep N.V.",
     "keys": [
+      "ING",
       "ING Groep"
     ]
   },
